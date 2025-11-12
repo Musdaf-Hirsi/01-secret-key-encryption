@@ -1,0 +1,5 @@
+Before publishing:
+- Replace student ID with <STUDENT_ID>.
+- Replace lab IPs with <LAB_IP>.
+- Remove keys, .env, hostnames.
+- Do not commit large wordlists (link instead).

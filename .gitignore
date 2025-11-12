@@ -1,0 +1,12 @@
+results/
+docs/*.pdf
+.DS_Store
+.vscode/
+.idea/
+*.o
+*.out
+keyfinder
+__pycache__/
+*.pyc
+wordlists/*
+!wordlists/README.md
